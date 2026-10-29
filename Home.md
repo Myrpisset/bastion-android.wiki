@@ -1,6 +1,6 @@
 # bastion_android
 
-**Dokumentation:** [pissmyran.github.io/bastion_android](https://pissmyran.github.io/bastion_android/)
+**Documentation:** [pissmyran.github.io/bastion_android](https://pissmyran.github.io/bastion_android/)
 
 ## Ingångar
 
